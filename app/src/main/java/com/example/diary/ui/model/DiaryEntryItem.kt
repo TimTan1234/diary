@@ -1,4 +1,4 @@
-package com.example.diary.ui.model
+﻿package com.example.diary.ui.model
 
 data class DiaryEntryItem(
     val id: String,
@@ -7,5 +7,6 @@ data class DiaryEntryItem(
     val weather: String,
     val location: String,
     val isDraft: Boolean,
+    val isBookmarked: Boolean,
     val updatedAt: Long
 )
